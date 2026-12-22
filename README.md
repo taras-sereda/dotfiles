@@ -6,6 +6,7 @@
 1. cp relevant part of .bashrc to $HOME/.bashrc
 1. fd ignore conf for rust's fd: `cp .fdignore <git-repo>`
 1. For fish shell: `cp config.fish $HOME/.config/fish/`
+1. Show NVIDIA GPU requests in the K9s Pods view with `mkdir -p ~/.config/k9s && cp k9s/views.yaml ~/.config/k9s/`
 1. git conf global: `cp .gitconfig $HOME/`
 1. git conf local repo: `cd <git-repo> && git config --local include.path .gitconfig`
 

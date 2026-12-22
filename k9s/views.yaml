@@ -1,0 +1,20 @@
+---
+views:
+  v1/pods:
+    columns:
+      - NAMESPACE
+      - NAME
+      - PF
+      - READY
+      - STATUS
+      - RESTARTS
+      - 'GPU:.spec.containers[*].resources.requests.nvidia\.com/gpu|R'
+      - CPU
+      - '%CPU/R'
+      - '%CPU/L'
+      - MEM
+      - '%MEM/R'
+      - '%MEM/L'
+      - IP
+      - NODE
+      - AGE
